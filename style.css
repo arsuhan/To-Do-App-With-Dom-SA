@@ -1,0 +1,319 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body Style */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.container {
+  background: #fff;
+  width: 90%;
+  max-width: 560px;
+  padding: 25px 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+/* Heading */
+.container h1 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 28px;
+}
+
+/* Error Message */
+.Error-Message {
+  color: #e74c3c;
+  background: #fdecea;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: none;
+  font-size: 14px;
+}
+
+/* Input Field */
+#todoInput {
+  width: 80%;
+  padding: 10px;
+  border: 2px solid #764ba2;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+#todoInput:focus {
+  border-color: #667eea;
+}
+
+/* Add Button */
+.add-Btn {
+  padding: 12px 15px;
+  border: none;
+  background: #764ba2;
+  color: #fff;
+  border-radius: 8px;
+  margin-left: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-Btn:hover {
+  background: #667eea;
+}
+
+/* Todo List */
+.todo-List {
+  list-style: none;
+  margin-top: 20px;
+  text-align: left;
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+/* Scrollbar */
+.todo-List::-webkit-scrollbar {
+  width: 6px;
+}
+
+.todo-List::-webkit-scrollbar-thumb {
+  background: #bca9f2;
+  border-radius: 10px;
+}
+
+/* Todo Item */
+.todo-List li {
+  background: #f3f1f9;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.todo-List li:hover {
+  background: #eae6f7;
+}
+
+/* Completed Task */
+.todo-List li.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* To Do Item Row */
+.todo-Item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f7ff;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  font-family: sans-serif;
+}
+
+/* Task Text */
+.todo-Text {
+  flex: 1;
+  font-size: 16px;
+  color: #333;
+}
+
+/* button start */
+
+
+
+
+/* Reset Default Button Style */
+button {
+  background: none;
+  border: none;
+  outline: none;
+}
+
+/* To Do Item Row */
+.todo-Item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9f7ff;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  font-family: sans-serif;
+}
+
+/* Task Text */
+.todo-Text {
+  flex: 1;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Edit Button */
+.edit-Btn {
+  background-color: #805ad5 !important; /* Purple */
+  color: #fff !important;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 8px;
+}
+.edit-Btn:hover {
+  background-color: #6b46c1 !important; /* Darker Purple on Hover */
+}   
+
+/* Delete Button */
+.delete-Btn {
+  background-color: #e53e3e !important; /* Red */
+  color: #fff !important;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-Btn:hover {
+  background-color: #c53030 !important; /* Darker Red on Hover */
+}
+
+/* Save Button */
+.save-Btn {
+  background-color: #38a169 !important; /* Green */
+  color: #fff !important;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+.save-Btn:hover {
+  background-color: #2f855a;
+}
+
+/* Pagination Buttons */
+.pagination-Btn {
+  background-color: #805ad5 !important; /* Purple */
+  color: white !important;
+  border: none;
+  padding: 6px 10px;
+  margin: 3px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* button end */
+
+/* Action Buttons */
+.todo-List button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 8px;
+  transition: 0.2s;
+}
+
+.todo-List button.edit {
+  color: #3498db;
+}
+
+.todo-List button.delete {
+  color: #e74c3c;
+}
+
+/* .todo-List button:hover {
+  transform: scale(1.1);
+} */
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pagination button {
+  padding: 6px 10px;
+  border: none;
+  background: #764ba2;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagination button.active {
+  background: #667eea;
+}
+
+.pagination button:hover {
+  background: #8e7be9;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .container {
+    padding: 20px 15px;
+  }
+
+  #todoInput {
+    width: 65%;
+    font-size: 14px;
+  }
+
+  .add-Btn {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+
+  .container h1 {
+    font-size: 24px;
+  }
+}
